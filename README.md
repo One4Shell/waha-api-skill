@@ -12,7 +12,7 @@ so it installs with a single command via [`npx skills`](https://github.com/verce
 — no cloning, no config:
 
 ```bash
-npx skills add https://github.com/h4shell/waha-api-skill --skill waha-api
+npx skills add https://github.com/One4Shell/waha-api-skill --skill waha-api
 ```
 
 `npx skills` auto-detects which coding agents you have installed and copies
@@ -27,19 +27,19 @@ If you'd rather not depend on the `skills` CLI, use the plain shell
 installer bundled in this repo instead:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/h4shell/waha-api-skill/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/One4Shell/waha-api-skill/main/install.sh | bash
 ```
 
 To pass options through the pipe, use `bash -s --`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/h4shell/waha-api-skill/main/install.sh | bash -s -- --claude
+curl -fsSL https://raw.githubusercontent.com/One4Shell/waha-api-skill/main/install.sh | bash -s -- --claude
 ```
 
 Or clone and run it locally (no network access needed at install time):
 
 ```bash
-git clone https://github.com/h4shell/waha-api-skill.git
+git clone https://github.com/One4Shell/waha-api-skill.git
 cd waha-api
 ./install.sh --dir /path/to/your/project
 ```

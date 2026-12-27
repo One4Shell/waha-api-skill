@@ -3,11 +3,11 @@
 #
 # Usage:
 #   ./install.sh [--dir <path>] [--path <path>] [--claude] [--force]
-#   curl -fsSL https://raw.githubusercontent.com/h4shell/waha-api-skill/main/install.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/h4shell/waha-api-skill/main/install.sh | bash -s -- --claude
+#   curl -fsSL https://raw.githubusercontent.com/One4Shell/waha-api-skill/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/One4Shell/waha-api-skill/main/install.sh | bash -s -- --claude
 set -euo pipefail
 
-REPO_SLUG="${WAHA_API_REPO:-h4shell/waha-api-skill}"
+REPO_SLUG="${WAHA_API_REPO:-One4Shell/waha-api-skill}"
 REPO_BRANCH="${WAHA_API_BRANCH:-main}"
 
 TARGET_DIR="$(pwd)"
